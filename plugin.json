@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "astronyd"
+  },
+  "description": "Find Uzbekistan and worldwide jobs with evidence-based vacancy screening, remote eligibility, sponsorship checks and salary statistics.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#7C3AED",
+        "brandColorDark": "#A78BFA",
+        "capabilities": [],
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.svg",
+        "composerIconDark": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Find jobs in Uzbekistan that fit my experience and show salary comparisons.",
+          "Find remote jobs that explicitly accept workers based in Uzbekistan.",
+          "Find visa-sponsored jobs and check the employer and sponsorship evidence."
+        ],
+        "developerName": "astronyd",
+        "displayName": "Jobhunt",
+        "logo": "./assets/icon.svg",
+        "logoDark": "./assets/icon.svg",
+        "longDescription": "Search hh.uz, OLX.uz and international sources in Uzbek, Russian or English. Compare up to 15 vacancies, assess scam evidence, check remote eligibility and visa sponsorship, and report salary medians and percentiles in UZS/USD. Uses research tools available in the host; no separate server or application submission.",
+        "shortDescription": "Uzbekistan & worldwide jobs"
+      }
+    }
+  },
+  "keywords": [
+    "jobs",
+    "Uzbekistan",
+    "remote",
+    "sponsorship",
+    "salary"
+  ],
+  "license": "MIT",
+  "name": "jobhunt",
+  "version": "1.0.1"
+}

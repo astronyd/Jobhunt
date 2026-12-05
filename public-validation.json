@@ -1,0 +1,18 @@
+{
+  "archive_integrity": "passed",
+  "internal_package_links": "passed",
+  "license_exact_original_bytes": true,
+  "LF_policy": "all public text",
+  "private_identifier_and_secret_pattern_scan": "passed",
+  "archive_file_counts": {
+    "ChatGPT": 18,
+    "Claude": 16,
+    "Gemini": 18
+  },
+  "publication": "blocked: GitHub CLI unauthenticated; connected tools have no release asset upload",
+  "runtime_tests": "not rerun",
+  "portable_regression_tests": {
+    "executed": 15,
+    "passed": 15
+  }
+}
